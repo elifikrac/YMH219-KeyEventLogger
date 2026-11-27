@@ -35,11 +35,11 @@ Nesne Tabanlı Programlama (YMH 219) dersi için geliştirilen, klavye olayları
 ## Ekran Görüntüleri
 **Kayıt sırasında**
 
-![Kayıt ekranı](screenshots/kayit.png)
+![Kayıt ekranı](screenshots/Kayit.png)
 
 **Dosyaya kaydetme**
 
-![Dosyaya kaydetme](screenshots/kaydetme.png)
+![Dosyaya kaydetme](screenshots/Kaydetme.png)
 
 ## Kapsam ve Güvenlik Sınırı
 Bu uygulama gerçek bir sistem keylogger'ı **değildir**. Yalnızca kendi penceresi odaktayken olay yakalar. Global klavye dinleme, arka planda gizli çalışma, otomatik başlatma, parola yakalama, başka uygulamalardan veri toplama veya ağ üzerinden veri gönderme yapılmaz.
